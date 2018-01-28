@@ -46,8 +46,8 @@
         id: 666,
         name: "AC/DC",
         album_ids: [999, 232, 102], // songs_ids also? or songs through album assoc?
-        img_url: "https://busites.com/content/discography/highwaytohell.jpg", //path or link?
-        current_user_follows: true, // show in library
+        img_path: "some/path/pics/highwaytohell.jpg",
+        current_user_follows: true, // show in user library
         //BONUS:
         // related_artists_id: [12, 204, 502],
         // monthly_plays: 122040502,
@@ -57,7 +57,7 @@
         id: 424,
         name: "Britney Spears",
         album_ids: [102, 482, 627],
-        img_url: "https://images1/press-shot-1-bspears.jpg",
+        img_path: "some/path/bspears.jpg",
         current_user_follows: false,
         //BONUS:
         // related_artists_id: [102, 884, 19],
@@ -75,7 +75,7 @@
       11: {
         id: 11,
         username: "music_fan311",
-        img_url: "http://o.com/2x/Eyes-Girl-Face-Portrair-Lure-1961529.jpg",
+        img_path: "some/path/pic/portrait_1961529.jpg",
         current_user_follows: true,
         playlists_ids: [44, 71, 292], //show if playlist is public
         //BONUS:
@@ -85,7 +85,7 @@
       23: {
         id: 23,
         username: "rockerrrr666",
-        img_url: "http://maxp.com/people-Urban-Fashion-Trends-3094042.jpg",
+        img_path: "some/path/pics/pic-3094042.jpg",
         current_user_follows: false,
         //BONUS:
         // following_ids: [53, 917, 12],
@@ -95,7 +95,7 @@
         id: 25,
         username: "classixxxhunter",
         friends_ids: [23, 11, 84, 43],
-        img_url: "http://msas.com/static/photo/ng-Blond-3089486.jpg",
+        img_path: "some/path/photo/blond-3089486.jpg",
         current_user_follows: false,
         //BONUS:
         // following_ids: [91, 24, 12],
@@ -108,7 +108,7 @@
         id: 1,
         title: "TGIF",
         author_id: 29,
-        img_url: "http://pic.freepic.com/static/2x3089486.jpg",
+        img_path: "some/path/playlist_pics/3089486.jpg",
         current_user_follows: true,
         current_user_owns: true,
         songs_ids: [60, 231, 22, 18, 371],
@@ -119,7 +119,7 @@
         id: 2,
         title: "Chill Study Beats",
         author_id: 610,
-        img_url: "http://pic.freepic.com/static/2x3102989486.jpg",
+        img_path: "some/path/playlist_pics/128732.jpg",
         current_user_follows: false,
         current_user_owns: false,
         songs_ids: [60, 231, 22, 18, 371],
@@ -130,7 +130,7 @@
         id: 3,
         title: "House Party",
         author_id: 762,
-        img_url: "http://pic.freepic.com/photo/1272o1nskj.jpg",
+        img_path: "/some/path/playlist_pics/1272o1nskj.jpg",
         current_user_follows: false,
         current_user_owns: false,
         //Bonus
@@ -141,7 +141,7 @@
   },
 
   playback: {
-    song_id: 153, // also artist_id? etc, etc? or through assoc?
+    song_id: 153,
     artist_id: 211,
     status: "PLAYING", // [PAUSED, PLAYING, LOADING]
     volume: 0.3,
@@ -162,7 +162,7 @@
     current_user: {
       id: 25,
       username: "classixxxhunter",
-      img_url: "/some/path/user_pic.jpeg",
+      img_path: "/some/path/user_pic.jpeg",
       //BONUS:
       // premium_user: true/false,
       // following_ids: [91, 24, 12],
@@ -172,7 +172,7 @@
 
   //BONUS:
   ui: {
-    loading: true/false //do I need this?? no loading spinners etc
+    loading: true/false
   }
 }
 ```
