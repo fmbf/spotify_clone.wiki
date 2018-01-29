@@ -50,12 +50,14 @@
 + `/search/results/:query_string` : search results show
 
 #### Bonus:
++ `/browse` : "home" show
 + `/browse/featured` : featured show
 + `/browse/genres` : genres show
 + `/browse/newreleases` : newreleases show
 + `/browse/discover` : discover show
 
 #### User Library:
++ `/library` : "home" show alt
 + `/library/playlists` : user's added playlists
 + `/library/songs` : user's added songs
 + `/library/albums` : user's added albums
