@@ -9,3 +9,5 @@ Welcome to the spotify_clone wiki!
 + [Sample State](https://github.com/fmbf/spotify_clone/wiki/Sample-State)
 
 + [Component Hierarchy](https://github.com/fmbf/spotify_clone/wiki/Component-Hierarchy)
+
++ [Wireframes](https://github.com/fmbf/spotify_clone/wiki/Wireframes)
