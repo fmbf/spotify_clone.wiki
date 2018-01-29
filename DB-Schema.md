@@ -32,9 +32,7 @@
 | artist_id   | integer   | not null, indexed, foreign key |
 | album_id    | integer   | indexed, foreign key           |
 | duration    | integer   | not null                       |
-| year        | integer   | not null                       |
 | song_path   | string    | not null                       |
-| img_path    | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * `artist_id` references `artist`
