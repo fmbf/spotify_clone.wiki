@@ -1,5 +1,5 @@
 # **Spotify Clone**
-#### Design Docs Preparation2: State Shape
+#### Design Docs Preparation: State Shape
 
 - What resources will I be fetching from the database?
 - What else do I need to keep track of in my app? (current user info, form errors, loading spinners, sorting strategies for lists, etc.)
@@ -19,6 +19,7 @@
         album_id: 999,
         duration: 197,
         song_path: "some/path/ACDC_Highway_To_Hell.mp3",
+        img_path: "some/path/pics/highwaytohell.jpg",
         current_user_added: true, // know if to include in user's Library
         //BONUS:
         // plays: 122040502,
@@ -30,6 +31,7 @@
         album_id: 999,
         duration: 132,
         song_path: "some/path/Drake_Hotline_Bling.mp3",
+        img_path: "some/path/pics/drakeviews.jpg",
         current_user_added: false,
         //BONUS:
         // plays: 452376223,
@@ -45,8 +47,9 @@
       666: {
         id: 666,
         name: "AC/DC",
-        album_ids: [999, 232, 102], // songs_ids also? or songs through album assoc?
-        img_path: "some/path/pics/highwaytohell.jpg",
+        album_ids: [999, 232, 102],
+        song_ids: [234, 943, 182],
+        img_path: "some/path/pics/ac.jpg",
         current_user_follows: true, // show in user library
         //BONUS:
         // related_artists_id: [12, 204, 502],
@@ -57,6 +60,7 @@
         id: 424,
         name: "Britney Spears",
         album_ids: [102, 482, 627],
+        song_ids: [199, 432, 192],
         img_path: "some/path/bspears.jpg",
         current_user_follows: false,
         //BONUS:
@@ -87,6 +91,7 @@
         username: "rockerrrr666",
         img_path: "some/path/pics/pic-3094042.jpg",
         current_user_follows: false,
+        playlists_ids: [154, 592, 182], //show if playlist is public
         //BONUS:
         // following_ids: [53, 917, 12],
         // followers_ids: [38, 128, 927]
@@ -97,6 +102,7 @@
         friends_ids: [23, 11, 84, 43],
         img_path: "some/path/photo/blond-3089486.jpg",
         current_user_follows: false,
+        playlists_ids: [102, 856, 964], //show if playlist is public
         //BONUS:
         // following_ids: [91, 24, 12],
         // followers_ids: [912, 64, 831]
@@ -122,7 +128,7 @@
         img_path: "some/path/playlist_pics/128732.jpg",
         current_user_follows: false,
         current_user_owns: false,
-        songs_ids: [60, 231, 22, 18, 371],
+        songs_ids: [23, 432, 93, 123, 123],
         //Bonus
         // followers: 19282
       },
@@ -133,6 +139,7 @@
         img_path: "/some/path/playlist_pics/1272o1nskj.jpg",
         current_user_follows: false,
         current_user_owns: false,
+        songs_ids: [103, 895, 234, 23, 543],
         //Bonus
         // followers: 870172
       }
@@ -143,6 +150,8 @@
   playback: {
     song_id: 153,
     artist_id: 211,
+    song_path: "some/path/awesomesong.mp3",
+    img_path: "some/path/pics/coolpic.jpg",
     status: "PLAYING", // [PAUSED, PLAYING, LOADING]
     volume: 0.3,
     mute: true/false,
@@ -163,6 +172,10 @@
       id: 25,
       username: "classixxxhunter",
       img_path: "/some/path/user_pic.jpeg",
+      playlists_ids: [476, 711, 222],
+      songs_ids: [983, 234, 543, 1234, 239],
+      albums_ids: [1093, 42, 726, 2464, 432],
+      artists_ids: [129, 512, 4233, 123, 489],
       //BONUS:
       // premium_user: true/false,
       // following_ids: [91, 24, 12],
@@ -172,7 +185,7 @@
 
   //BONUS:
   ui: {
-    loading: true/false
+    loading: true/false //do I need this?? no loading spinners etc
   }
 }
 ```
