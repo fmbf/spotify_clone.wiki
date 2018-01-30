@@ -1,6 +1,6 @@
 Welcome to the spotify_clone wiki!
 
-[Spotify](https://github.com/fmbf/spotify_clone)
+[Live - Spotify](https://github.com/fmbf/spotify_clone)
 
 + [DB Schema](https://github.com/fmbf/spotify_clone/wiki/DB-Schema)
 
