@@ -90,55 +90,14 @@
 Polymorphic association allowing users to follow:
 Playlists, Artists and other Users
 
-| Column Name   | Data Type | Details                           |
-|---------------|-----------|-----------------------------------|
-| id            | integer   | not null, primary key             |
-| user_id       | integer   | not null, indexed, foreign key    |
-| followable_id | integer   | polymorphic, indexed, foreign_key |
-| created_at    | datetime  | not null                          |
-| updated_at    | datetime  | not null                          |
+| Column Name     | Data Type | Details                           |
+|-----------------|-----------|-----------------------------------|
+| id              | integer   | not null, primary key             |
+| user_id         | integer   | not null, indexed, foreign key    |
+| followable_id   | integer   | polymorphic, indexed, foreign_key |
+| followable_type | string    | not null                          |
+| created_at      | datetime  | not null                          |
+| updated_at      | datetime  | not null                          |
 * `user_id` references `user`
-* `followable_id` references `Playlists`, `Artists` or `Users`
-
----
-# Joins Tables for User's Library
-
-# user_songs
-Songs added to user Library
-
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| song_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-* `user_id` references `user`
-* `song_id` references `song`
-
-
-# user_albums
-Albums added to user Library
-
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| album_id    | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-* `user_id` references `user`
-* `album_id` references `album`
-
-# user_artists
-Albums added to user Library
-
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| artist_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-* `user_id` references `user`
-* `artist_id` references `artist`
+* `followable_id` references `Playlists`, `Artists`, `Users`, `Songs`, `Albums`
+* `followable_type` references followable class name
