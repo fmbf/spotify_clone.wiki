@@ -19,7 +19,6 @@
         album_id: 999,
         duration: 197,
         song_path: "some/path/ACDC_Highway_To_Hell.mp3",
-        img_path: "some/path/pics/highwaytohell.jpg",
         current_user_added: true, // know if to include in user's Library
         //BONUS:
         // plays: 122040502,
@@ -31,7 +30,6 @@
         album_id: 999,
         duration: 132,
         song_path: "some/path/Drake_Hotline_Bling.mp3",
-        img_path: "some/path/pics/drakeviews.jpg",
         current_user_added: false,
         //BONUS:
         // plays: 452376223,
@@ -56,7 +54,7 @@
         // monthly_plays: 122040502,
         // about_id: 341 //join with artist bios/info
       },
-      32: {
+      424: {
         id: 424,
         name: "Britney Spears",
         album_ids: [102, 482, 627],
@@ -107,7 +105,35 @@
         // following_ids: [91, 24, 12],
         // followers_ids: [912, 64, 831]
       }
-    }
+    },
+
+    albums: {
+      423: {
+        id: 423,
+        title: "Ride The Lightning",
+        artist_id: 29,
+        img_path: "some/path/playlist_pics/3089486.jpg",
+        current_user_added: false,
+        songs_ids: [60, 231, 22, 18, 371],
+      },
+      234: {
+        id: 234,
+        title: "Views",
+        artist_id: 610,
+        img_path: "some/path/playlist_pics/781234.jpg",
+        current_user_added: false,
+        songs_ids: [23, 432, 93, 123, 123],
+      },
+      712: {
+        id: 712,
+        title: "Worlds",
+        artist_id: 762,
+        img_path: "/some/path/playlist_pics/asdfj123.jpg",
+        current_user_added: true,
+        songs_ids: [103, 895, 234, 23, 543],
+      }
+
+    },
 
     playlists: {
       1: {
