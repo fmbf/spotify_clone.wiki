@@ -30,7 +30,7 @@
 + `GET /api/follows` - return followed sources for current user (polymorphic)
 + `GET /api/follows/:user_id` - return followed sources for specific user
 + `POST /api/follows` - follow a source (playlist, user, artist, etc)
-+ `DELETE /api/follows/:follow_id` - unfollow a source
++ `DELETE /api/follows/:current_user_id` - unfollow a source
 
 ###### `search`
 + `GET /api/search/?q=<query_string>` - returns relevant results matching query
@@ -50,14 +50,14 @@
 + `/search/results/:query_string` : search results show
 
 #### Bonus:
-+ `/browse` : "home" show
++ `/browse` : redirect to `/browse/featured`
 + `/browse/featured` : featured show
 + `/browse/genres` : genres show
 + `/browse/newreleases` : newreleases show
 + `/browse/discover` : discover show
 
 #### User Library:
-+ `/library` : "home" show alt
++ `/library` : redirect to `/library/playlists`
 + `/library/playlists` : user's added playlists
 + `/library/songs` : user's added songs
 + `/library/albums` : user's added albums
