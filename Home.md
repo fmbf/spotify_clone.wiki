@@ -1,5 +1,7 @@
 Welcome to the spotify_clone wiki!
 
+[Spotify](https://github.com/fmbf/spotify_clone)
+
 + [DB Schema](https://github.com/fmbf/spotify_clone/wiki/DB-Schema)
 
 + [MVP List](https://github.com/fmbf/spotify_clone/wiki/MVP-List)
