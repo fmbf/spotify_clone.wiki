@@ -21,7 +21,7 @@
 | img_path   | string     | not null                       |
 | created_at | datetime   | not null                       |
 | updated_at | datetime   | not null                       |
-* `author_id` references `author`
+* `author_id` references `user`
 * index on [:title, :author_id], unique: true
 
 # songs
@@ -81,9 +81,9 @@
 | song_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-+ index on [:album_id, :song_id], unique: true
 * `album_id` references `album`
 * `song_id` references `song`
++ index on [:album_id, :song_id], unique: true
 
 ---
 # follows
